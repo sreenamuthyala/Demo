@@ -1,0 +1,26 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+
+}
+#earth_moon_image_container{
+    width: 350px;
+    height: 350px;
+    background-image: url(../../assets/Image/Earth.png),url(../../assets/Image/Space.png);
+    background-position: center;
+    background-size: 60%,200%;
+    margin: 150px auto;
+    background-repeat: no-repeat;
+    border-radius: 35%;
+    cursor: pointer;
+
+}
+#earth_moon_image_container:hover{
+    width: 350px;
+    height: 350px;
+    background-size:63.5%,200%;
+    background-image: url(../../assets/Image/Moon.png),url(../../assets/Image/Space.png);
+    transition: all 1000ms;
+
+}
